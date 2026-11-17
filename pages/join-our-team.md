@@ -48,7 +48,7 @@ You can also apply to the <a href="https://www.research-academy-ruhr.de/programm
 		<li>Neuroscience,</li>
 		<li>and related fields (such as Data Science).</li>
 	</ul>
-<p>We currently offer thesis supervision of students located at Ruhr University Bochum, TU Dortmund (Data Science), and University of Bonn.. Students from other universities should gather information about the formalities of executing their thesis at another university/faculty. For internships or student projects, we are open for students from all universities. If you are an external student, please send us information about how you would fund your internship or student project. Preference is given to students with experience in neuroimaging, programming, computational neuroscience, or neuropsychology. 
+<p>We currently offer thesis supervision of students located at Ruhr University Bochum, TU Dortmund (Data Science), and University of Bonn. Students from other universities should gather information about the formalities of executing their thesis at another university/faculty and should inform us about the procedure and the anticipated buraucratic load. For non-graded internships or student projects, we are open for students from all universities. If you are an external student, please send us information about how you would fund your internship or student project. For our internships, we only accept students with experience in neuroimaging, programming, computational neuroscience, or neuropsychology. 
 </p>
 <p>
 <p>
