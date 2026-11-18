@@ -48,11 +48,9 @@ You can also apply to the <a href="https://www.research-academy-ruhr.de/programm
 		<li>Neuroscience,</li>
 		<li>and related fields (such as Data Science).</li>
 	</ul>
-<p>We currently offer thesis supervision of students located at Ruhr University Bochum, TU Dortmund (Data Science), and University of Bonn. Students from other universities should gather information about the formalities of executing their thesis at another university/faculty and should inform us about the procedure and the anticipated buraucratic load. For non-graded internships or student projects, we are open for students from all universities. If you are an external student, please send us information about how you would fund your internship or student project. For our internships, we only accept students with experience in neuroimaging, programming, computational neuroscience, or neuropsychology. 
+<p>We currently offer thesis supervision of students located at Ruhr University Bochum, TU Dortmund (Data Science), and University of Bonn. Students from other universities should gather information about the formalities of executing their thesis at another university/faculty and should inform us about the procedure and the anticipated buraucratic load. For non-graded internships or student projects, we are open for students from all universities. If you are an external student, please send us information about how you would fund your internship or student project. For our internships, we only accept students with experience in neuroimaging, programming, computational neuroscience, or neuropsychology. Please apply for specific projects (see below):
 </p>
 <p>
-<p>
-<b>Currently available bachelor/ master theses and internships</b><p>
 	
 <p>Currently available topics are listed <a href="https://www.ini.rub.de/research/groups/computational_neurology/#available_theses_a_projects">on my institutional website of Ruhr University Bochum</a>. If you are interested, you can apply via e-mail (mail -ατ- computationalneurology.com) with your CV, why you selected a specific project from available topics, a short statement of motivation which should outline how your experience enables you to pursue the project, and your availability (preferred starting date/duration/hours per week available for projects).
 </p>
