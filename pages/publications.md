@@ -6,6 +6,9 @@ teaser: ""
 permalink: "/publications/"
 ---
 `Asterisks * indicate joint first authors`
+46: Structured AI-agent skills for TMS-EEG: Enhancing methodological reproducibility and knowledge transfer.
+:   Syrov, N., Nasibullina, A., Rademacher, R., Lev, Y., & <b>Kobeleva, X.</b> (2026).<br><b><u>Brain Horizons</u></b>, 1(1), 40-42.  [→ DOI](https://doi.org/10.1016/j.bhoriz.2026.10.005)
+
 45: Attentional Function in Patients With Amyotrophic Lateral Sclerosis is Moderated by Age and Education.
 :   Zoubi, M., Weydt, P., & <b>Kobeleva, X.</b> (2026).<br><b><u>Brain and Behavior</u></b>, 16(6), e71511.  [→ DOI](https://doi.org/10.1002/brb3.71511)
 
