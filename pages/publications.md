@@ -103,7 +103,7 @@ permalink: "/publications/"
 :   Meininger, V., Genge, A., … & NOG112264 Study Group (<b>Kobeleva, X.</b> part of NOG112264 Study Group) (2017).<br><b><u>The Lancet Neurology</u></b>, 16(3), 208-216.  [→ DOI](https://doi.org/10.1016/S1474-4422(16)30399-4)
 
 14: Forschung für Alle in der Junge-Neurologen-Postersession *(in German language)*.
-:   <b>Kobeleva, X.</b> (2017).<br><b><u>NeuroTransmitter</u></b>, S1/2017, 54.  [→ DOI](https://www.springermedizin.de/forschung-fuer-alle-in-der-junge-neurologen-postersession/14993934)
+:   <b>Kobeleva, X.</b> (2017).<br><b><u>NeuroTransmitter</u></b>, S1/2017, 54.  [→ DOI](https://doi.org/10.1007/s15016-017-6104-z)
 
 13: Working memory network changes in ALS: an fMRI Study.
 :   Vellage, A. K., Veit, M., <b>Kobeleva, X.</b>, Petri, S., Vielhaber, S., & Müller, N. G. (2016).<br><b><u>Frontiers in Neuroscience</u></b>, 10, 158.  [→ DOI](https://doi.org/10.3389/fnins.2016.00158)
@@ -127,7 +127,7 @@ permalink: "/publications/"
 :   <b>Kobeleva, X.</b>, Wegner, F., Brunotte, I., Dadak, M., Dengler, R., & Stangel, M. (2014).<br><b><u>Journal of Neuroinflammation</u></b>, 11(1), 19.  [→ DOI](https://doi.org/10.1186/1742-2094-11-19)
 
 6: DGN-Kongress 2013. Wo muss ich hin? – Medizin für kluge Köpfe *(in German language)*.
-:   Ossig, C., <b>Kobeleva, X.</b>, Wilcken, S., Müller, L., Bernhard, F., & Angermaier, A. (2013).<br><b><u>NeuroTransmitter</u></b>, S1/2013, 50-52.  [→ DOI](https://www.springermedizin.de/wo-muss-ich-hin-medizin-und-mehr-fuer-kluge-koepfe/9317426)
+:   Ossig, C., <b>Kobeleva, X.</b>, Wilcken, S., Müller, L., Bernhard, F., & Angermaier, A. (2013).<br><b><u>NeuroTransmitter</u></b>, S1/2013, 50-52.  [→ DOI](https://doi.org/10.1007/s15016-013-0322-9)
 
 5: The European Association of Young Neurologists and Trainees in 2013: striking a blow for European junior neurologists.
 :   Macerollo, A., Varga, E. T., Györfi, O., <b>Kobeleva, X.</b>, Paterson, R. W., & Sellner, J. (2013).<br><b><u>European Journal of Neurology</u></b>, 20(4), e54-e58.  [→ DOI](https://doi.org/10.1111/ene.12114)
