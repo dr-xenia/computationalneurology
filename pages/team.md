@@ -100,6 +100,18 @@ approaches for personalized brain modelling, with a particular focus on hybrid w
 
 <div class="media">
 	<div class="img">
+		<img src="/images/profile_ruizhao.jpg">
+	</div>
+	<div class="content">
+		<h2 style="margin:0px;">Rui Zhao</h2>
+		<p>PhD Candidate</p>		
+		<p>Rui Zhao joined is a PhD student at the Computational Neurology Group since January 2027. Previously, she completed her Master's studies in Cognitive Science at Ruhr University Bochum, and undergraduate studies in Psychology at the University of Amsterdam. In her Master's thesis (also supervised by Prof. Kobeleva), she used whole-brain neural mass modelling to investigate the influence of amyloid and tau on brain network dynamics in Alzheimer's disease.</p>
+	</div>
+</div>
+
+
+<div class="media">
+	<div class="img">
 		<img src="/images/profile_shotoyamada.jpg">
 	</div>
 	<div class="content">
@@ -154,18 +166,6 @@ approaches for personalized brain modelling, with a particular focus on hybrid w
 		<h2 style="margin:0px;">Skyla Schmidt</h2>
 		<p>Student research assistant</p>		
 		<p>Skyla Schmidt completed her undergraduate studies in Psychology at Maastricht University and seeks to continue her studies with a Master's degree at Ruhr University Bochum. In 2025, she joined the Computational Neurology Group as a student research assistant for Dr. Nikolai Syrov's study on state-dependent personalized neurostimulation.</p>
-	</div>
-</div>
-
-
-<div class="media">
-	<div class="img">
-		<img src="/images/profile_ruizhao.jpg">
-	</div>
-	<div class="content">
-		<h2 style="margin:0px;">Rui Zhao</h2>
-		<p>Student research assistant</p>		
-		<p>Rui Zhao joined the Computational Neurology Group as a research assistant in 2026, supporting in the preparation and analysis of neuroimaging data. She currently pursues her Master's studies in Cognitive Science at Ruhr University Bochum, following undergraduate studies in Psychology at the University of Amsterdam. In her Master's thesis (supervised by Prof. Kobeleva), she uses whole-brain neural mass modelling to investigate how amyloid and tau influence brain network dynamics in Alzheimer's disease.</p>
 	</div>
 </div>
 
