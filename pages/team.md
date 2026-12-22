@@ -105,7 +105,7 @@ approaches for personalized brain modelling, with a particular focus on hybrid w
 	<div class="content">
 		<h2 style="margin:0px;">Rui Zhao</h2>
 		<p>PhD Candidate</p>		
-		<p>Rui Zhao joined is a PhD student at the Computational Neurology Group since January 2027. Previously, she completed her Master's studies in Cognitive Science at Ruhr University Bochum, and undergraduate studies in Psychology at the University of Amsterdam. In her Master's thesis (also supervised by Prof. Kobeleva), she used whole-brain neural mass modelling to investigate the influence of amyloid and tau on brain network dynamics in Alzheimer's disease.</p>
+		<p>Rui Zhao joined the is a PhD student at the Computational Neurology Group. Before starting this position in January 2027, she was as a student research assistant. Previously, she completed her Master's studies in Cognitive Science at Ruhr University Bochum, and undergraduate studies in Psychology at the University of Amsterdam. In her Master's thesis (also supervised by Prof. Kobeleva), she used whole-brain neural mass modelling to investigate the influence of amyloid and tau on brain network dynamics in Alzheimer's disease.</p>
 	</div>
 </div>
 
