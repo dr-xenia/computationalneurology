@@ -88,6 +88,18 @@ approaches for personalized brain modelling, with a particular focus on hybrid w
 
 <div class="media">
 	<div class="img">
+		<img src="/images/profile_ludovicagibillini.jpg">
+	</div>
+	<div class="content">
+		<h2 style="margin:0px;">Ludovica Gibillini</h2>
+		<p>PhD Candidate</p>
+		<p>Ludovica Gibillini joined the Computational Neurology Group as a PhD candidate in January 2027. She holds a double Master's degree in Applied Neuroscience from the University of Milan and Maastricht University. In her PhD, she focuses on the neural mechanisms underlying episodic memory, particularly the interactions between the prefrontal cortex and the cortico-hippocampal network. Her research combines TMS-EEG and fMRI with Bayesian modelling and EEG oscillatory analysis.</p>
+	</div>
+</div>
+
+
+<div class="media">
+	<div class="img">
 		<img src="/images/profile_fredericktrefz.jpg">
 	</div>
 	<div class="content">
@@ -147,12 +159,24 @@ approaches for personalized brain modelling, with a particular focus on hybrid w
 
 <div class="media">
 	<div class="img">
+		<img src="/images/profile_dilankamali.jpg">
+	</div>
+	<div class="content">
+		<h2 style="margin:0px;">Dilan Kamali</h2>
+		<p>Student research assistant</p>		
+		<p>Dilan Kamali graduated from the University of Cologne with a Bachelor's degree in Psychology and is currently pursuing a Master's degree in Psychology at Ruhr University Bochum. She joined the Computational Neurology Group as a student research assistant in 2027.</p>
+	</div>
+</div>
+
+
+<div class="media">
+	<div class="img">
 		<img src="/images/profile_skylaschmidt.jpg">
 	</div>
 	<div class="content">
 		<h2 style="margin:0px;">Skyla Schmidt</h2>
 		<p>Student research assistant</p>		
-		<p>Skyla Schmidt completed her undergraduate studies in Psychology at Maastricht University and seeks to continue her studies with a Master's degree at Ruhr University Bochum. In 2025, she joined the Computational Neurology Group as a student research assistant for Dr. Nikolai Syrov's study on state-dependent personalized neurostimulation.</p>
+		<p>Skyla Schmidt completed her undergraduate studies in Psychology at Maastricht University and now continues her studies with a Master's degree at Ruhr University Bochum. In 2025, she joined the Computational Neurology Group as a student research assistant for Dr. Nikolai Syrov's study on state-dependent personalized neurostimulation.</p>
 	</div>
 </div>
 
