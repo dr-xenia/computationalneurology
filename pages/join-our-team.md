@@ -19,7 +19,6 @@ You can also apply to the <a href="https://www.research-academy-ruhr.de/programm
 
 <b>In general</b>, we are happy to host and supervise <b>PhD and postdoctoral projects</b> on computational neuroscience topics and can contribute a good computing and experimental infrastructure given an appropriate funding source of your own position, e.g., through a scholarship through the German Academic Exchange Service, German Research Foundation or mobility grants from your home country. If you are interested in applying for a scholarship, please send us a brief sketch of your research proposal and your CV. 
 
-</p>
 <br>	
 <p></p>
 <b>Medical doctoral (MD) theses</b>
